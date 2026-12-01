@@ -1,0 +1,2529 @@
+{
+  "京成上野": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "日暮里": {
+    "faces": 2,
+    "tracks": 3,
+    "type": "複合型（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "新三河島": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "町屋": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "千住大橋": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "京成関屋": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "堀切菖蒲園": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "お花茶屋": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "青砥": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式・二層構造",
+    "note": "前版の確認済み概略。階別の模式表示。",
+    "status": "reference",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "F",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "京成高砂": {
+    "faces": 3,
+    "tracks": 5,
+    "type": "複合型（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "京成小岩": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "江戸川": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "国府台": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "市川真間": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "菅野": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成八幡": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "鬼越": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成中山": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "東中山": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "京成西船": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "海神": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成船橋": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "大神宮下": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "船橋競馬場": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "谷津": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成津田沼": {
+    "faces": 3,
+    "tracks": 6,
+    "type": "島式3面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "京成大久保": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "実籾": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "八千代台": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "京成大和田": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "勝田台": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "志津": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "ユーカリが丘": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成臼井": {
+    "faces": 2,
+    "tracks": 3,
+    "type": "複合型（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "京成佐倉": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "大佐倉": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成酒々井": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "宗吾参道": {
+    "faces": 2,
+    "tracks": 3,
+    "type": "複合型（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "公津の杜": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成成田": {
+    "faces": 2,
+    "tracks": 3,
+    "type": "複合型（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "空港第2ビル": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "成田空港": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "押上": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "京成曳舟": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "八広": {
+    "faces": 2,
+    "tracks": 3,
+    "type": "複合型（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "四ツ木": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成立石": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "柴又": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成金町": {
+    "faces": 1,
+    "tracks": 1,
+    "type": "単式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T"
+    ]
+  },
+  "京成幕張本郷": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成幕張": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "検見川": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成稲毛": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "みどり台": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "西登戸": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "新千葉": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京成千葉": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "千葉中央": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "千葉寺": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "大森台": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "学園前": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "おゆみ野": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "ちはら台": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "東成田": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "東松戸": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "新鎌ヶ谷": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "千葉ニュータウン中央": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式",
+    "note": "公開資料「北総線における土木・建築・機械設備の概要」の記述を参照。",
+    "status": "reference",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "印旛日本医大": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式",
+    "note": "公開資料「北総線における土木・建築・機械設備の概要」の記述を参照。",
+    "status": "reference",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "成田湯川": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "松戸": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "上本郷": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "松戸新田": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "みのり台": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "八柱": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "常盤平": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "五香": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "元山": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "くぬぎ山": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "北初富": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "初富": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "鎌ヶ谷大仏": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "二和向台": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "三咲": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "滝不動": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "高根公団": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "高根木戸": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "北習志野": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "習志野": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "薬園台": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "前原": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "新津田沼": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "泉岳寺": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ],
+    "status": "reference",
+    "note": "東京都議会 都市整備委員会速記録第八号（2017年）を参照。"
+  },
+  "品川": {
+    "faces": 2,
+    "tracks": 3,
+    "type": "複合型（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "北品川": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "新馬場": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "青物横丁": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "鮫洲": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "立会川": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "大森海岸": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "平和島": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "大森町": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "梅屋敷": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京急蒲田": {
+    "faces": 2,
+    "tracks": 6,
+    "type": "切欠き式・二層構造",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "F",
+      "T",
+      "P",
+      "T",
+      "T"
+    ],
+    "status": "reference",
+    "note": "交通新聞2019年3月8日の記事を参照。模式図は切欠きを簡略化。"
+  },
+  "雑色": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "六郷土手": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京急川崎": {
+    "faces": 3,
+    "tracks": 6,
+    "type": "複合型（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "八丁畷": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "鶴見市場": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京急鶴見": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "花月総持寺": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "生麦": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京急新子安": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "子安": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "神奈川新町": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "京急東神奈川": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "神奈川": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "横浜": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "戸部": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "日ノ出町": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "黄金町": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "南太田": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "井土ヶ谷": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "弘明寺": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "上大岡": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "屏風浦": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "杉田": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京急富岡": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "能見台": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "金沢文庫": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "金沢八景": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "追浜": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京急田浦": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "安針塚": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "逸見": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "汐入": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "横須賀中央": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "県立大学": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "堀ノ内": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "京急大津": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "馬堀海岸": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "浦賀": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "糀谷": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "大鳥居": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "穴守稲荷": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "天空橋": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "羽田空港第3ターミナル": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "羽田空港第1・第2ターミナル": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "港町": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "鈴木町": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "川崎大師": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "東門前": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "大師橋": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "小島新田": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "六浦": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "神武寺": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "逗子・葉山": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "新大津": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "北久里浜": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京急久里浜": {
+    "faces": 2,
+    "tracks": 3,
+    "type": "複合型（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "YRP野比": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "京急長沢": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "津久井浜": {
+    "faces": 2,
+    "tracks": 2,
+    "type": "相対式（仮）",
+    "note": "ゲーム用の仮構造。実駅の構造は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T",
+      "T",
+      "P"
+    ]
+  },
+  "三浦海岸": {
+    "faces": 2,
+    "tracks": 3,
+    "type": "複合型（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "三崎口": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "西馬込": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "馬込": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "中延": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "戸越": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "五反田": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "高輪台": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "三田": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "大門": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "新橋": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "東銀座": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "宝町": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "日本橋": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "人形町": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "東日本橋": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "浅草橋": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "蔵前": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "浅草": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "本所吾妻橋": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "新柴又": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "矢切": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "北国分": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "秋山": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "松飛台": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "大町": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "西白井": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式",
+    "note": "公開資料「北総線における土木・建築・機械設備の概要」の記述を参照。",
+    "status": "reference",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "白井": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式",
+    "note": "公開資料「北総線における土木・建築・機械設備の概要」の記述を参照。",
+    "status": "reference",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "小室": {
+    "faces": 1,
+    "tracks": 2,
+    "type": "島式",
+    "note": "公開資料「北総線における土木・建築・機械設備の概要」の記述を参照。",
+    "status": "reference",
+    "layout": [
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "印西牧の原": {
+    "faces": 2,
+    "tracks": 4,
+    "type": "島式2面",
+    "note": "公開資料「北総線における土木・建築・機械設備の概要」の記述を参照。",
+    "status": "reference",
+    "layout": [
+      "T",
+      "P",
+      "T",
+      "T",
+      "P",
+      "T"
+    ]
+  },
+  "芝山千代田": {
+    "faces": 1,
+    "tracks": 1,
+    "type": "単式（仮）",
+    "note": "ゲーム用の仮構造。実駅との一致は未確認。",
+    "status": "model",
+    "layout": [
+      "P",
+      "T"
+    ]
+  }
+}
